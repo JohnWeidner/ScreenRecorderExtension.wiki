@@ -1,6 +1,6 @@
 Welcome to the ScreenRecorderExtension wiki!
 
-This project gets published to the Chrome web store at:
+This chrome extension gets published to the Chrome web store at:
 https://chrome.google.com/webstore/detail/screen-recorder/olfiakiemgabphalhjfjbcmganhfkbcg
 
 It is currently not "public" on the web store so you won't find it by searching; you'll need to use the link above.   
